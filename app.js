@@ -23,8 +23,7 @@
         </ul>
 
         <div class="placeholder">
-          [Здесь будет введение и общая информация о проекте. Вы можете
-          добавить текст, изображения и схемы вручную.]
+          [текст]
         </div>
       `
     },
@@ -37,8 +36,7 @@
         свои задачи на определённом этапе жизненного цикла изделия.</p>
 
         <div class="placeholder">
-          [Подробное описание классов систем: их функции, взаимосвязи и
-          классификация. Добавьте информацию здесь.]
+          [текст]
         </div>
       `
     },
@@ -56,7 +54,7 @@
         </ul>
 
         <div class="placeholder">
-          [Добавьте подробное описание каждой из систем, примеры и схемы.]
+          [текст]
         </div>
       `
     },
@@ -72,7 +70,7 @@
         </ul>
 
         <div class="placeholder">
-          [Добавьте информацию о функциях PDM и PLM, их роли в производстве.]
+          [текст]
         </div>
       `
     },
@@ -90,7 +88,7 @@
         </ul>
 
         <div class="placeholder">
-          [Добавьте подробности об ERP, MRP, QMS и их взаимодействии.]
+          [текст]
         </div>
       `
     }
@@ -133,37 +131,50 @@
     });
   }
 
+  /* Имя страницы по произвольному пути: /classes, /classes.html, /classes/ */
+  function pageFromPath(path) {
+    const name = (path || "")
+      .replace(/^\/+|\/+$/g, "")
+      .replace(/\.html$/i, "");
+    return pages[name] ? name : "home";
+  }
+
   function handleNav(path) {
-    const name = path.replace(/^\/+|\/+$/g, "") || "home";
-    if (!pages[name]) {
-      // если страница неизвестна — показываем home
+    const clean = (path || "")
+      .replace(/^\/+|\/+$/g, "")
+      .replace(/\.html$/i, "");
+
+    // неизвестная страница — показываем home и чистим адрес
+    if (clean !== "" && !pages[clean]) {
       renderPage("home");
       history.replaceState({ page: "home" }, "", "/");
       return;
     }
-    renderPage(name);
-    history.pushState({ page: name }, "", path);
+
+    renderPage(clean || "home");
+    if (window.location.pathname !== path) {
+      history.pushState({ page: clean || "home" }, "", path);
+    }
   }
 
   /* ---- Инициализация ---- */
   document.addEventListener("DOMContentLoaded", function () {
-    // клик по вкладкам ленты
-    const tabs = document.querySelectorAll(".ribbon__tab");
-    tabs.forEach(function (tab) {
-      tab.addEventListener("click", function (e) {
-        e.preventDefault();
-        const path = e.currentTarget.getAttribute("href");
-        handleNav(path);
-      });
+    document.addEventListener("click", function (e) {
+      if (e.defaultPrevented) return;
+      if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      const target = e.target;
+      const link = target && target.closest ? target.closest('a[href^="/"]') : null;
+      if (!link) return;
+      e.preventDefault();
+      handleNav(link.getAttribute("href"));
     });
 
     // back / forward
-    window.addEventListener("popstate", function (e) {
-      const name = (e.state && e.state.page) || "home";
-      renderPage(name);
+    window.addEventListener("popstate", function () {
+      renderPage(pageFromPath(window.location.pathname));
     });
 
-    // первичная загрузка
-    renderPage("home");
+    // первичная загрузка (! тут проблема была!, рендерилась всегда home)
+    renderPage(pageFromPath(window.location.pathname));
   });
 })();
