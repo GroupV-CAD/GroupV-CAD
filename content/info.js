@@ -14,9 +14,7 @@ window.PAGES["info"] = {
         <div class="author__name">Тимакин Виктор</div>
         <div class="author__topic">
           <a href="/classes/">Классы систем в инженерном ПО</a><br />
-          Материал прислан в виде документов Word (.docx):
-          <em>ввод</em>, <em>легкие виды</em>, <em>средние виды</em>,
-          <em>тяжелые виды</em>.
+          Полная статья с разбиенем на три типа.
         </div>
       </div>
 
