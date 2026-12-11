@@ -27,7 +27,22 @@ jobs:
 
       - name: Install nginx site config
         run: |
-          sudo cp deploy/nginx-groupv-cad.conf /etc/nginx/sites-available/groupv-cad.conf
-          sudo ln -sf /etc/nginx/sites-available/groupv-cad.conf /etc/nginx/sites-enabled/groupv-cad.conf
-          sudo nginx -t
-          sudo systemctl reload nginx
+          run_privileged() {
+            if [ "$(id -u)" -eq 0 ]; then
+              "$@"
+            elif command -v sudo >/dev/null 2>&1; then
+              sudo "$@"
+            else
+              echo "This step requires root privileges or sudo." >&2
+              return 1
+            fi
+          }
+
+          run_privileged cp \
+            deploy/nginx-groupv-cad.conf \
+            /etc/nginx/sites-available/groupv-cad.conf
+          run_privileged ln -sf \
+            /etc/nginx/sites-available/groupv-cad.conf \
+            /etc/nginx/sites-enabled/groupv-cad.conf
+          run_privileged nginx -t
+          run_privileged systemctl reload nginx
