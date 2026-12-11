@@ -3,37 +3,25 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Группа В — Инженерное ПО</title>
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="icon" href="data:,">
+  <title>Тема 2. Классы систем инженерного ПО — Группа В</title>
+  <meta name="description" content="Тема 2. Классы систем инженерного ПО. Курсовая работа группы В по теме «Классы систем инженерного ПО»." />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="icon" href="data:," />
 </head>
 <body>
-  <!-- CAD-style ribbon -->
-  <header class="ribbon" id="ribbon">
-    <div class="ribbon__brand">GroupV</div>
-    <nav class="ribbon__tabs" id="ribbonTabs">
-      <a href="/" data-tab="home" class="ribbon__tab ribbon__tab--active" title="Введение">
-        <span class="ribbon__icon">&#127979;</span><span class="ribbon__label">Введение</span>
-      </a>
-      <a href="/classes" data-tab="classes" class="ribbon__tab" title="Классы систем">
-        <span class="ribbon__icon">&#9881;</span><span class="ribbon__label">Классы систем</span>
-      </a>
-      <a href="/ca-systems" data-tab="ca-systems" class="ribbon__tab" title="CAD, CAM, CAE">
-        <span class="ribbon__icon">&#128202;</span><span class="ribbon__label">CAD, CAM, CAE</span>
-      </a>
-      <a href="/data-control" data-tab="data-control" class="ribbon__tab" title="PDM, PLM">
-        <span class="ribbon__icon">&#128190;</span><span class="ribbon__label">Управление данными</span>
-      </a>
-      <a href="/org-control" data-tab="org-control" class="ribbon__tab" title="ERP, MRP, QMS">
-        <span class="ribbon__icon">&#128194;</span><span class="ribbon__label">Управление предприятием</span>
-      </a>
-    </nav>
-  </header>
+  <!-- CAD-style ribbon: вкладки строятся в app.js -->
+  <header class="ribbon" id="ribbon"></header>
 
   <main class="canvas" id="canvas">
-    <!-- Home page content (default) -->
+    <noscript><div class="placeholder">Для работы сайта нужен включённый JavaScript.</div></noscript>
   </main>
 
-  <script src="app.js"></script>
+  <script src="/content/home.js"></script>
+  <script src="/content/classes.js"></script>
+  <script src="/content/ca-systems.js"></script>
+  <script src="/content/data-control.js"></script>
+  <script src="/content/org-control.js"></script>
+  <script src="/content/info.js"></script>
+  <script src="/app.js"></script>
 </body>
 </html>

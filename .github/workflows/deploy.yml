@@ -22,4 +22,12 @@ jobs:
             --exclude='README.md' \
             --exclude='LICENSE' \
             --exclude='.gitignore' \
+            --exclude='deploy/' \
             ./ /var/www/html/
+
+      - name: Install nginx site config
+        run: |
+          sudo cp deploy/nginx-groupv-cad.conf /etc/nginx/sites-available/groupv-cad.conf
+          sudo ln -sf /etc/nginx/sites-available/groupv-cad.conf /etc/nginx/sites-enabled/groupv-cad.conf
+          sudo nginx -t
+          sudo systemctl reload nginx
