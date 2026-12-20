@@ -132,10 +132,13 @@ html, body {
   border-top: 1px solid var(--cad-border);
 }
 
-.page {
-  max-width: 900px;
-}
 
+.h1,
+.page,
+.page-indicator {
+  max-width: 900px;
+  margin-inline: auto;
+}
 
 .page [id] {
   scroll-margin-top: 12px;
