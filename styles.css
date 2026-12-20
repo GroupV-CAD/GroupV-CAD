@@ -136,6 +136,11 @@ html, body {
   max-width: 900px;
 }
 
+
+.page [id] {
+  scroll-margin-top: 12px;
+}
+
 .h1 {
   font-size: 22px;
   color: var(--cad-blue-light);
@@ -261,7 +266,7 @@ p, .paragraph {
 
 .toc__title { font-weight: 600; }
 
-/* --- Иллюстрации в стиле Википедии: рамка + подпись под картинкой --- */
+
 .figure,
 .thumb {
   margin: 14px 0 18px;
