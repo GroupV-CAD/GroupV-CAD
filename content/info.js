@@ -88,7 +88,6 @@ window.PAGES["info"] = {
 
     <div class="sources-block">
       <h3>PDM и PLM: управление данными</h3>
-      <p class="note">НЕТ ТОЧНОГО ИСТОЧНИКА! БЫЛ ПРОСТО ru.wikipedia.org. БЕРУ ПРИМЕРНЫЕ САЙТЫ ПО ИМЕНИ ФАЙЛОВ!</p>
       <ul class="sources">
         <li><a href="https://ru.wikipedia.org/wiki/%D0%A3%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC%D0%B8"
               target="_blank" rel="noopener noreferrer">ru.wikipedia.org — «Управление данными»</a>
