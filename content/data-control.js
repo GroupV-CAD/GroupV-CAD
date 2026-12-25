@@ -44,16 +44,7 @@ window.PAGES["data-control"] = {
            alt="Работа с аналитическими отчётами и таблицами" loading="lazy" />
       <figcaption>Работа с отчётами и таблицами данных.</figcaption>
     </figure>
-
-
-
-
-
-
-
-
-
-    
+    <spacer height="3" width="3"></spacer>
     <h2 id="pdm">2. PDM — управление данными об изделии</h2>
 
     <figure class="figure figure--right">
