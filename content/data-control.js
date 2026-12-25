@@ -45,6 +45,15 @@ window.PAGES["data-control"] = {
       <figcaption>Работа с отчётами и таблицами данных.</figcaption>
     </figure>
 
+
+
+
+
+
+
+
+
+    
     <h2 id="pdm">2. PDM — управление данными об изделии</h2>
 
     <figure class="figure figure--right">
