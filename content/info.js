@@ -45,7 +45,7 @@ window.PAGES["info"] = {
       <div class="author">
         <div class="author__name">Попов Иван</div>
         <div class="author__topic">
-          <a>Техническая часть работы</a><br />
+          <a>Техническая часть работы</a>https://github.com/GroupV-CAD<br />
           Настройка сервера для доступа к сайту через сеть Интернет.
         </div>
       </div>
@@ -53,7 +53,7 @@ window.PAGES["info"] = {
       <div class="author">
         <div class="author__name">Азаренко Данил</div>
         <div class="author__topic">
-          <a>Техническая часть работы</a><br />
+          <a>Техническая часть работы</a>https://github.com/GroupV-CAD<br />
           Координация материала, и верстка сайта.
         </div>
       </div>
