@@ -63,8 +63,16 @@ window.PAGES["info"] = {
 
     <div class="sources-block">
       <h3>Классы систем в инженерном ПО</h3>
-      <p class="note">НЕТ ИСТОЧНИКА. ИСПРАВИТЬ!</p>
+      <ul class="sources">
+        <li><a href="http://bigor.bmstu.ru/?cnt/?doc=190_CAD/8004.mod/?cou=Default/AIS.cou" target="_blank" rel="noopener noreferrer">bigor.bmstu.ru</a>
+          — лекция «Типы САПР в области машиностроения» (МГТУ им. Н.Э. Баумана): деление CAD-систем на лёгкие, средние и тяжёлые, примеры систем каждого класса.</li>
+        <li><a href="https://isicad.ru/ru/articles.php?article_num=17381" target="_blank" rel="noopener noreferrer">isicad.ru</a>
+          — интервью «T-FLEX CAD 14: на пути к тяжёлой САПР»: границы классов САПР, сборки из десятков и сотен тысяч деталей, принадлежность NX, CATIA и Creo к «тяжёлому» уровню.</li>
+        <li><a href="https://controleng.ru/programmnye-sredstva/sapr/t-flex-cad-17/" target="_blank" rel="noopener noreferrer">controleng.ru</a>
+          — статья «Новая версия отечественной САПР T-FLEX CAD 17»: демо-модель самолёта (около 49 тыс. тел) со структурой сборки, поверхностным моделированием и деревом построений.</li>
+      </ul>
     </div>
+
 
     <div class="sources-block">
       <h3>CAD, CAM, CAE</h3>
@@ -118,8 +126,5 @@ window.PAGES["info"] = {
           — QMS-системы: обзор.</li>
       </ul>
     </div>
-
-    <h2 id="about">О сайте</h2>
-    <p>---</p>
   `
 };
